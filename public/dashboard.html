@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Smart Complaint Management</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/dashboard.html"><i class="fa-solid fa-building-shield"></i> CampusFix</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/dashboard.html" style="color: var(--primary-color);">Dashboard</a></li>
+            <li><a href="/submit-complaint.html">Submit Complaint</a></li>
+            <li><a href="/complaint-status.html">My Complaints</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <button id="logoutBtn" class="btn btn-outline"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-wrapper">
+        <div class="dashboard-header">
+            <div>
+                <h2>Welcome, <span id="userNameDisplay">Student</span>! ✨</h2>
+                <p>Track your complaints and keep your campus beautiful.</p>
+            </div>
+            <div>
+                <a href="/submit-complaint.html" class="btn btn-primary" style="padding: 1rem 1.5rem;"><i class="fa-solid fa-plus"></i> New Complaint</a>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" id="totalCount">0</div>
+                <div class="stat-title">Total Submitted</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="pendingCount" style="color: #f59e0b;">0</div>
+                <div class="stat-title">Pending</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="resolvedCount" style="color: #22c55e;">0</div>
+                <div class="stat-title">Resolved</div>
+            </div>
+        </div>
+
+        <h3 class="mb-1" style="color: #334155;">Recent Activity</h3>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID / Category</th>
+                        <th>Description</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="recentComplaintsBody">
+                    <tr><td colspan="4" class="text-center">Loading Data...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CampusFix Complaint Management.</p>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initDashboard();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Status | Smart Complaint Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/dashboard.html"><i class="fa-solid fa-building-shield"></i> CampusFix</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/dashboard.html">Dashboard</a></li>
+            <li><a href="/submit-complaint.html">Submit Complaint</a></li>
+            <li><a href="/complaint-status.html" style="color: var(--primary-color);">My Complaints</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <button id="logoutBtn" class="btn btn-outline"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-wrapper">
+        <div class="dashboard-header mb-2">
+            <div>
+                <h2>Complaint History 📋</h2>
+                <p>View all your submitted complaints and their current status.</p>
+            </div>
+            <div>
+                <a href="/submit-complaint.html" class="btn btn-primary" style="padding: 0.8rem 1.2rem; font-size: 0.9rem;"><i class="fa-solid fa-plus"></i> New</a>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th width="15%">Complaint ID</th>
+                        <th width="15%">Category</th>
+                        <th width="35%">Description</th>
+                        <th width="10%">Image</th>
+                        <th width="15%">Date Submitted</th>
+                        <th width="10%">Status</th>
+                    </tr>
+                </thead>
+                <tbody id="allComplaintsBody">
+                    <tr><td colspan="6" class="text-center">Loading...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content" style="text-align: center;">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="modalImage" class="modal-img" src="" alt="Complaint Image">
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 CampusFix Complaint Management.</p>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadAllComplaints);
+
+        function openModal(imgSrc) {
+            document.getElementById('modalImage').src = imgSrc;
+            document.getElementById('imageModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').style.display = 'none';
+        }
+
+        // Close when clicking outside
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('imageModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

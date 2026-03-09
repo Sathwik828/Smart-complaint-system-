@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Complaint Management System</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/"><i class="fa-solid fa-building-shield"></i> CampusFix</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="/login.html" class="btn btn-outline">Login</a>
+            <a href="/register.html" class="btn btn-primary">Register</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <div style="display: inline-block; padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); color: var(--primary-color); border-radius: 9999px; font-weight: 700; font-size: 0.85rem; margin-bottom: 1.5rem; letter-spacing: 0.5px;">🚀 NEW V2.0 LIVE</div>
+            <h1>Smart <span>Complaint</span><br>Management System</h1>
+            <p>Report issues instantly. Track your complaints in real-time. Keep your college and hostel environment clean, safe, and fully functional with our intelligent routing system.</p>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                <a href="/register.html" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1.15rem; border-radius: 9999px;">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="/login.html" class="btn btn-outline" style="padding: 1rem 2rem; font-size: 1.15rem; border-radius: 9999px;">Track Issue <i class="fa-solid fa-magnifying-glass"></i></a>
+            </div>
+            
+            <div style="margin-top: 3rem; display: flex; align-items: center; gap: 1rem;">
+                <div style="display: flex; gap: -10px;">
+                    <img src="https://i.pravatar.cc/100?img=1" style="width: 40px; height: 40px; border-radius: 50%; border: 3px solid white;">
+                    <img src="https://i.pravatar.cc/100?img=2" style="width: 40px; height: 40px; border-radius: 50%; border: 3px solid white; margin-left: -15px;">
+                    <img src="https://i.pravatar.cc/100?img=3" style="width: 40px; height: 40px; border-radius: 50%; border: 3px solid white; margin-left: -15px;">
+                </div>
+                <div style="font-size: 0.9rem; color: var(--text-light);">
+                    <strong style="color: var(--text-dark);">500+</strong> complaints resolved this month!
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=800" alt="Students on Campus" style="border: 8px solid white;">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="section-title">
+            <h2>Why Use <span>CampusFix</span>?</h2>
+            <p>Our platform provides a seamless experience for students and administrators alike to manage campus infrastructure efficiently.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3>Quick Reporting</h3>
+                <p>Submit issues in under a minute with categories and photo evidence for faster resolution.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <h3>Real-time Tracking</h3>
+                <p>Stay updated on the status of your complaints dynamically from your personalized dashboard.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
+                <h3>Admin Management</h3>
+                <p>Dedicated portals for administrators to easily assign, prioritize, and resolve campus issues.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Secure & Reliable</h3>
+                <p>Your data is protected with secure authentication and encrypted cloud databases.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=800&q=80" alt="About CampusFix">
+            </div>
+            <div class="about-content">
+                <div class="badge-label">About Us</div>
+                <h2>Empowering a Better Campus Experience</h2>
+                <p>CampusFix was built with a single goal in mind: to eliminate the friction between students reporting infrastructure problems and the administration fixing them.</p>
+                <p>We realize that broken benches, water leakages, and sudden electrical outages disrupt educational harmony. By digitizing this tedious physical process, we save hundreds of hours of manual logging, ensuring issues are routed directly to the right department.</p>
+                <ul class="about-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Digital-first approach to facility management.</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Promotes transparency and accountability.</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Easy-to-use, minimal learning curve.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CampusFix Complaint Management. All rights reserved.</p>
+    </footer>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
